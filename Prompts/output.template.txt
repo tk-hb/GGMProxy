@@ -1,0 +1,5 @@
+{{reasoning_output}}
+
+---
+
+Use the draft above to produce the final answer for the user.
